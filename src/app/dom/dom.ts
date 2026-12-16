@@ -5,6 +5,7 @@ import {yellowSubmarine} from '../funcions.js'
 import {changeSize} from '../funcions.js'
 // @ts-ignore
 import {countWords} from '../funcions.js';
+import {ServicioService} from '../servicio-service';
 
 @Component({
   imports: [],
@@ -14,7 +15,7 @@ import {countWords} from '../funcions.js';
   standalone: true
 })
 export class DOM implements OnInit{
-  constructor() {}
+  constructor(private s:ServicioService) {}
 
   ngOnInit() {
     // Ejercicio 1
@@ -38,6 +39,10 @@ export class DOM implements OnInit{
     // Ejercicio 7
     document.getElementById('imagen')!.innerHTML = '<img src="foto.jpg" width="200">'
 
+    // Ejercicio 10
+    let destino = document.getElementById('destino')!
+    destino.innerHTML = this.s.getTexto()
+    destino.style.color = 'red'
 
 
   }
