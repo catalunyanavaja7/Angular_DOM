@@ -11,8 +11,14 @@ export class DOM implements OnInit{
   constructor() {}
 
   ngOnInit() {
+    // Ejercicio 1
     let mayusculas = document.getElementById('mayus')!;
     mayusculas.innerText = mayusculas.innerText.toUpperCase()
+
+    // Ejercicio 2
+    let url = document.getElementById('url')!;
+    url.innerText = document.URL
+
 
   }
 
