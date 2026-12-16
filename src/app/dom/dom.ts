@@ -1,4 +1,8 @@
 import {Component, OnInit} from '@angular/core';
+// @ts-ignore
+import {yellowSubmarine} from '../funcions.js'
+// @ts-ignore
+import {changeSize} from '../funcions.js'
 
 @Component({
   imports: [],
@@ -18,6 +22,13 @@ export class DOM implements OnInit{
     // Ejercicio 2
     let url = document.getElementById('url')!;
     url.innerText = document.URL
+
+    // Ejercicio 3
+    yellowSubmarine('amarillo')
+
+    // Ejercicio 4
+    changeSize('tabla')
+
 
 
   }
