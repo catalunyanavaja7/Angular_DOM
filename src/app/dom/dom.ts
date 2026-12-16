@@ -3,6 +3,8 @@ import {Component, OnInit} from '@angular/core';
 import {yellowSubmarine} from '../funcions.js'
 // @ts-ignore
 import {changeSize} from '../funcions.js'
+// @ts-ignore
+import {countWords} from '../funcions.js';
 
 @Component({
   imports: [],
@@ -28,6 +30,13 @@ export class DOM implements OnInit{
 
     // Ejercicio 4
     changeSize('tabla')
+
+    // Ejercicio 6
+    let recuento = countWords('frase')
+    document.getElementById('recuento')!.innerHTML = 'Letras: ' + recuento;
+
+    // Ejercicio 7
+    document.getElementById('imagen')!.innerHTML = '<img src="foto.jpg" width="200">'
 
 
 
