@@ -1,4 +1,4 @@
-import {Component, OnInit} from '@angular/core';
+import {Component, Input, OnInit} from '@angular/core';
 // @ts-ignore
 import {yellowSubmarine} from '../funcions.js'
 // @ts-ignore
@@ -15,7 +15,13 @@ import {ServicioService} from '../servicio-service';
   standalone: true
 })
 export class DOM implements OnInit{
-  constructor(private s:ServicioService) {}
+
+  @Input() inputMensaje: string;
+
+  constructor(private s:ServicioService) {
+    this.inputMensaje = ''
+
+  }
 
   ngOnInit() {
     // Ejercicio 1
@@ -43,6 +49,11 @@ export class DOM implements OnInit{
     let destino = document.getElementById('destino')!
     destino.innerHTML = this.s.getTexto()
     destino.style.color = 'red'
+
+    // Ejercicio 11
+    document.getElementById('mensajePadre')!.innerHTML = this.inputMensaje
+
+
 
 
   }
